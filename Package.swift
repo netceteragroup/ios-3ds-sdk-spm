@@ -17,8 +17,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "ThreeDS_SDK",
-            url: "https://nexus.extranet.netcetera.biz/nexus/repository/public-repository-maven/com/netcetera/nca-341-2/3ds-sdk/ios/release/2.7.00/ThreeDS_SDK.zip",
-            checksum: "939dacfeb89202c3769b880981558c106d4a6c0b990e51d48539c638db0b6671"
+            url: "https://nexus.extranet.netcetera.biz/nexus/repository/public-repository-maven/com/netcetera/nca-341-2/3ds-sdk/ios/release/2.7.01/ThreeDS_SDK.zip",
+            checksum: "3799efeba47f09a4670046830240ac4fcc31453ef68e0bcc821e37e650b0e3ac"
         )
     ]
 )
