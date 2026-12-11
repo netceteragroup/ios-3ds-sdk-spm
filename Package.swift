@@ -1,10 +1,10 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 import PackageDescription
 
 let package = Package(
     name: "ThreeDS_SDK",
     platforms: [
-        .iOS(.v11)
+        .iOS(.v15)
     ],
     products: [
         // Products define the executables and libraries a package produces, and make them visible to other packages.
@@ -17,8 +17,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "ThreeDS_SDK",
-            url: "https://nexus.extranet.netcetera.biz/nexus/repository/public-repository-maven/com/netcetera/nca-341-2/3ds-sdk/ios/release/2.7.01/ThreeDS_SDK.zip",
-            checksum: "3799efeba47f09a4670046830240ac4fcc31453ef68e0bcc821e37e650b0e3ac"
+            url: "https://nexus.extranet.netcetera.biz/nexus/repository/public-repository-maven/com/netcetera/nca-341-2/3ds-sdk/ios/release/2.7.10/ThreeDS_SDK.zip",
+            checksum: "808f790f34dd2f111a4d73be483a01b814ebc28c8e483d76c661e9eff1241684"
         )
     ]
 )
